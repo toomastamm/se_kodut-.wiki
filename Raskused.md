@@ -1,0 +1,1 @@
+* Tööjaotus kahe inimese vahel, kellel on erinevad oskuslikud tasemed.
